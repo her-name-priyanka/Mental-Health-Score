@@ -1,4 +1,3 @@
-﻿# Mental-Health-Score
 # Mental-Health-Score
 
 A machine learning web app that predicts a student's mental health score from social media use, study and lifestyle habits.
